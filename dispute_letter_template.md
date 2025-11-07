@@ -1,0 +1,1 @@
+[Template] Dispute Letter — fictional sample text for demonstrating communication templates.

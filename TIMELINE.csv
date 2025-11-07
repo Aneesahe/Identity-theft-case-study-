@@ -1,0 +1,3 @@
+timestamp_utc,event_type,organization,contact_method,description_nonpii,action_taken,status
+2025-08-15 14:00,Detection,Bank (Example),App alert,Unauthorized transaction detected,Card locked; dispute opened,Closed
+2025-08-18 17:30,Detection,Mobile Carrier (Example),No service,SIM swap suspected,Fraud case opened,Open
